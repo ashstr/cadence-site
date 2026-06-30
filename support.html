@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Support — Cadence</title>
+<style>
+  :root {
+    --bg: #0F0F12; --surface: #1C1C22; --accent: #A3FF12;
+    --text: #FFFFFF; --muted: #A0A0A8;
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0; background: var(--bg); color: var(--text);
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+    line-height: 1.65; -webkit-font-smoothing: antialiased;
+  }
+  .wrap { max-width: 720px; margin: 0 auto; padding: 48px 24px 80px; }
+  header { border-bottom: 1px solid #2A2A32; padding-bottom: 20px; }
+  .brand { font-size: 20px; font-weight: 700; letter-spacing: -0.02em; }
+  .brand span { color: var(--accent); }
+  h1 { font-size: 30px; letter-spacing: -0.02em; margin: 32px 0 12px; }
+  h2 { font-size: 19px; margin: 36px 0 8px; }
+  p, li { color: #D8D8DE; }
+  a { color: var(--accent); }
+  .card {
+    background: var(--surface); border: 1px solid #2A2A32; border-radius: 14px;
+    padding: 22px 24px; margin: 20px 0;
+  }
+  .email { font-size: 18px; font-weight: 600; }
+  .muted { color: var(--muted); font-size: 14px; }
+  details { margin: 10px 0; border-bottom: 1px solid #2A2A32; padding-bottom: 10px; }
+  summary { cursor: pointer; font-weight: 600; padding: 8px 0; }
+  footer { margin-top: 56px; border-top: 1px solid #2A2A32; padding-top: 20px; }
+  footer a { margin-right: 18px; }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header><div class="brand">Cadence<span>.</span></div></header>
+
+  <h1>Support</h1>
+  <p>Cadence is a fast, offline workout timer for CrossFit and functional fitness.
+  Need help or have a feature request? Get in touch — I read every message.</p>
+
+  <div class="card">
+    <div class="muted">Contact</div>
+    <div class="email"><a href="mailto:ashraf.elkoly@gmail.com">ashraf.elkoly@gmail.com</a></div>
+  </div>
+
+  <h2>Frequently asked</h2>
+
+  <details>
+    <summary>Does the screen stay on during a workout?</summary>
+    <p>Yes. Cadence keeps the display awake for the entire timer and offers a screen
+    lock so an accidental tap can't stop your clock.</p>
+  </details>
+
+  <details>
+    <summary>Do I need an account or internet connection?</summary>
+    <p>No. Cadence works fully offline. There's no sign-in, no account, and no data
+    leaves your device.</p>
+  </details>
+
+  <details>
+    <summary>Which timer modes are supported?</summary>
+    <p>FOR TIME, AMRAP, EMOM, INTERVAL, TABATA, and CUSTOM — plus a full Hyrox run +
+    station trainer with configurable distances and amounts.</p>
+  </details>
+
+  <details>
+    <summary>Why does the app ask for microphone permission?</summary>
+    <p>It doesn't use the microphone. The audio playback library references microphone
+    APIs, so iOS requires the description. Cadence never records audio.</p>
+  </details>
+
+  <footer>
+    <a href="index.html">Home</a>
+    <a href="privacy.html">Privacy</a>
+    <span class="muted">© 2026 Cadence</span>
+  </footer>
+</div>
+</body>
+</html>
